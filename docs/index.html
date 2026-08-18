@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clip Autoposter</title>
+<style>
+  :root {
+    --ink: #1a1a2e;
+    --muted: #5b5b72;
+    --line: #e6e6ef;
+    --accent: #7C3AED;
+    --accent2: #FF2D55;
+    --bg: #fbfbfe;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, "Segoe UI", Inter, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.6;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 72px 24px 96px; }
+  .badge {
+    display: inline-block;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    color: var(--accent);
+    background: #f3edff;
+    padding: 4px 12px;
+    border-radius: 999px;
+    margin-bottom: 20px;
+  }
+  h1 {
+    font-size: 40px;
+    line-height: 1.1;
+    margin: 0 0 12px;
+    letter-spacing: -0.02em;
+  }
+  .sub { color: var(--muted); font-size: 18px; margin: 0 0 40px; }
+  .card {
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 24px;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  .card h2 { font-size: 17px; margin: 0 0 4px; }
+  .card p { color: var(--muted); font-size: 14px; margin: 0; }
+  .btn {
+    flex-shrink: 0;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    color: #fff;
+    background: linear-gradient(135deg, var(--accent2), var(--accent));
+    padding: 10px 18px;
+    border-radius: 8px;
+    white-space: nowrap;
+  }
+  footer {
+    margin-top: 56px;
+    padding-top: 24px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 13px;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <span class="badge">Projeto pessoal · Desktop app</span>
+    <h1>Clip Autoposter</h1>
+    <p class="sub">
+      Aplicativo desktop que divide vídeos em clipes curtos e agenda a publicação
+      em contas de redes sociais que o próprio usuário controla.
+    </p>
+
+    <div class="card">
+      <div>
+        <h2>Termos de Serviço</h2>
+        <p>Regras de uso do app</p>
+      </div>
+      <a class="btn" href="terms.html">Ver termos</a>
+    </div>
+
+    <div class="card">
+      <div>
+        <h2>Política de Privacidade</h2>
+        <p>Como os dados de acesso são tratados</p>
+      </div>
+      <a class="btn" href="privacy.html">Ver política</a>
+    </div>
+
+    <footer>
+      Clip Autoposter é um app de uso pessoal/local, executado localmente (Streamlit) pelo próprio usuário.
+    </footer>
+  </div>
+</body>
+</html>

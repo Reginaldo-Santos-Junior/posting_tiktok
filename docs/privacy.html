@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Política de Privacidade — Clip Autoposter</title>
+<style>
+  :root { --ink:#1a1a2e; --muted:#5b5b72; --line:#e6e6ef; --accent:#7C3AED; --bg:#fbfbfe; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family:-apple-system,"Segoe UI",Inter,Helvetica,Arial,sans-serif; background:var(--bg); color:var(--ink); line-height:1.7; }
+  .wrap { max-width: 680px; margin:0 auto; padding: 56px 24px 96px; }
+  a { color: var(--accent); }
+  h1 { font-size: 30px; letter-spacing:-0.02em; margin-bottom: 4px; }
+  .updated { color: var(--muted); font-size: 13px; margin-bottom: 40px; }
+  h2 { font-size: 18px; margin-top: 40px; }
+  p, li { color: #33334a; font-size: 15px; }
+  .back { display:inline-block; margin-bottom: 24px; font-size: 14px; color: var(--muted); text-decoration:none; }
+  table { width:100%; border-collapse: collapse; margin-top: 12px; font-size: 14px; }
+  th, td { text-align:left; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight:600; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="index.html">&larr; Voltar</a>
+    <h1>Política de Privacidade</h1>
+    <p class="updated">Última atualização: agosto de 2026</p>
+
+    <p>
+      Esta política descreve como o Clip Autoposter ("o App") trata dados durante
+      sua operação. O App é executado localmente, na máquina do próprio usuário.
+    </p>
+
+    <h2>1. Dados acessados pelo App</h2>
+    <table>
+      <tr><th>Dado</th><th>Finalidade</th><th>Onde fica armazenado</th></tr>
+      <tr><td>Tokens de acesso (Instagram/TikTok)</td><td>Publicar vídeos na conta do próprio usuário</td><td>Arquivo local <code>.env</code>, na máquina do usuário</td></tr>
+      <tr><td>Arquivos de vídeo</td><td>Gerar e publicar os clipes</td><td>Pasta local do projeto</td></tr>
+      <tr><td>Legendas e agendamento</td><td>Organizar a fila de publicação</td><td>Banco de dados local (SQLite), na máquina do usuário</td></tr>
+    </table>
+
+    <h2>2. Compartilhamento de dados</h2>
+    <p>
+      O App não envia dados a nenhum servidor de terceiros além das próprias
+      APIs oficiais do Instagram (Meta Graph API) e do TikTok (Content Posting API),
+      exclusivamente para realizar as publicações solicitadas pelo usuário.
+      Nenhum dado é vendido, compartilhado com anunciantes ou usado para fins
+      além dos descritos aqui.
+    </p>
+
+    <h2>3. Retenção e exclusão</h2>
+    <p>
+      Todos os dados ficam armazenados localmente. O usuário pode apagá-los a
+      qualquer momento excluindo os arquivos locais do projeto (banco de dados,
+      pasta de clipes e arquivo <code>.env</code>).
+    </p>
+
+    <h2>4. Segurança</h2>
+    <p>
+      Como o App roda localmente, a segurança dos dados depende das práticas de
+      segurança da máquina do próprio usuário (ex.: não compartilhar o arquivo
+      <code>.env</code> nem os tokens de acesso).
+    </p>
+
+    <h2>5. Contato</h2>
+    <p>
+      Dúvidas sobre esta política podem ser enviadas através do repositório do
+      projeto no GitHub.
+    </p>
+  </div>
+</body>
+</html>
